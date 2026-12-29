@@ -1,2 +1,2 @@
-# Free-screenshot-app-built-in-rust
+# WinSnap
 lightweight free screenshot app built in rust using opencode
